@@ -1,0 +1,72 @@
+# ======================================
+# Python
+# ======================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS / Linux
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# Artifacts
+artifacts/
+reports/figures/
+
+# Vector databases
+*.faiss
+*.index
+chroma/
+qdrant/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Python version manager
+.python-version
+
+# Ruff / MyPy
+.ruff_cache/
+.mypy_cache/
+
+# Coverage
+coverage.xml
+
+# Temporary (development only)
+pyproject.toml
+setup.sh
+notebooks/
+datasets/
